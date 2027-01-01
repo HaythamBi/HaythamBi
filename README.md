@@ -4,7 +4,7 @@ I'm a software engineer by profession, a curious technologist by nature, and a b
 
 I enjoy exploring emerging technologies, turning ideas into working applications, and finding creative solutions to everyday problems. I'm driven by curiosity and the desire to understand how things work — and how they could work better.
 
-GitHub is my personal playground, a space to experiment, challenge ideas, learn by building, and explore what's possible with technology.
+GitHub is my playground, a space to experiment, challenge ideas, learn by building, and explore what's possible with technology.
 
 ## What Drives Me
 
